@@ -3,3 +3,30 @@
 @media(max-width:850px){main{padding:18px}.studio{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr}.canvas-column{grid-row:1}.masthead p{display:none}}
 @media(max-width:480px){main{padding:12px}.masthead{margin-bottom:16px}h1{font-size:31px}h1 small{display:block;font-size:12px;margin:6px 0 0}aside{grid-template-columns:1fr}.panel{padding:15px}.view-controls label{margin:0}.compare-views{grid-template-columns:1fr}.viewport header span{display:none}.archive header{flex-wrap:wrap}}
 .canvas-column,aside{min-width:0}.work-list{max-width:100%}
+/* 照片校正与量测 */
+.photo-panel h3{font-size:13px;margin:16px 0 8px;color:#243954}
+.photo-thumbs{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.thumb-group small{margin:0 0 4px}
+.thumb{display:inline-flex;gap:2px}
+.thumb button{font-size:12px;padding:5px 9px;min-height:32px}
+.thumb button[aria-pressed=true]{background:#dce9fb;border-color:#487db5}
+.photo-work{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;margin-top:12px}
+.photo-stage{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#0e1930;cursor:crosshair}
+.photo-stage img{display:block;width:100%;height:auto;user-select:none}
+.photo-stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.photo-left small select{width:auto;margin-left:6px;padding:3px}
+.photo-right{display:flex;flex-direction:column;gap:8px}
+.cand-list{display:flex;flex-direction:column;gap:6px;max-height:300px;overflow:auto}
+.cand{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid var(--line);border-radius:7px;padding:7px 10px;font-size:12px;cursor:pointer}
+.cand.chosen{border-color:#487db5;background:#eaf3ff}
+.cand span{flex:1}
+.cand small{display:block;color:var(--muted)}
+.cand button{font-size:11px;padding:4px 8px;min-height:28px;white-space:nowrap}
+.measure-row{cursor:default}
+.ok{color:#1c7a4d}
+.no{color:#a33c2a}
+.joint .pair,.measure .pair{align-items:center;flex-wrap:wrap}
+.joint select{width:auto;padding:7px}
+label.inline{display:flex;align-items:center;gap:6px;margin:0;color:#243954}
+.dyaw{width:140px;padding:7px;border:1px solid var(--line);border-radius:6px}
+@media(max-width:900px){.photo-work{grid-template-columns:1fr}}
